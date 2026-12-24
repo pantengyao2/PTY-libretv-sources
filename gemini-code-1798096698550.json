@@ -3,29 +3,10 @@
   "version": 2,
   "sources": [
     {
-      "name": "暴风资源（示例点播源）",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
-      "detail": "https://bfzyapi.com",
+      "name": "非凡影视",
+      "url": "https://api.ffzyapi.com/api.php/provide/vod",
+      "detail": "https://api.ffzyapi.com",
       "isAdult": false
-    },
-    {
-      "name": "非凡影视（需替换最新域名）",
-      "url": "https://example-ffzy.com/api.php/provide/vod",
-      "detail": "https://example-ffzy.com",
-      "isAdult": false
-    },
-    {
-      "name": "黑木耳影视（需替换最新域名）",
-      "url": "https://example-heimuer.com/api.php/provide/vod",
-      "detail": "https://example-heimuer.com",
-      "isAdult": false
-    }
-  ],
-  "liveSources": [
-    {
-      "name": "示例直播源",
-      "url": "https://example.com/list.m3u",
-      "epg": "https://example.com/epg.xml.gz"
     }
   ]
 }
